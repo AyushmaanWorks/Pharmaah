@@ -1,0 +1,85 @@
+{
+  "scraping_project": "Pharma Intelligence Monitor - Complete",
+  "version": "2.0",
+  "global_keywords": [
+    "Approved",
+    "Price",
+    "Notification",
+    "Generic",
+    "Clinical Trial",
+    "NPPA",
+    "CDSCO",
+    "FDA",
+    "Patent",
+    "Drug Launch",
+    "Market Access"
+  ],
+  "defaults": {
+    "enabled": true,
+    "max_items": 20,
+    "fetch_full_text": true,
+    "respect_robots_txt": true,
+    "sleep_seconds": 1.0,
+    "user_agent": "PharmaIntelMonitor/2.0"
+  },
+  "sources": [
+    {
+      "name": "Express Pharma",
+      "type": "rss_feed",
+      "category": "news",
+      "priority": "high",
+      "enabled": true,
+      "rss_url": "https://www.expresspharma.in/feed/"
+    },
+    {
+      "name": "Medical Dialogues",
+      "type": "rss_feed",
+      "category": "news",
+      "priority": "high",
+      "enabled": true,
+      "rss_url": "https://medicaldialogues.in/feed"
+    },
+    {
+      "name": "PharmaBiz",
+      "type": "rss_feed",
+      "category": "news",
+      "priority": "high",
+      "enabled": true,
+      "rss_url": "http://pharmabiz.com/rss/newsrss.aspx"
+    },
+    {
+      "name": "Fierce Pharma",
+      "type": "rss_feed",
+      "category": "news",
+      "priority": "medium",
+      "enabled": true,
+      "rss_url": "https://www.fiercepharma.com/rss/xml"
+    },
+    {
+      "name": "BioSpace News",
+      "type": "rss_feed",
+      "category": "news",
+      "priority": "medium",
+      "enabled": true,
+      "rss_url": "https://www.biospace.com/news/rss"
+    },
+    {
+      "name": "1mg Health Articles",
+      "type": "rss_feed",
+      "category": "e-pharma",
+      "priority": "low",
+      "enabled": true,
+      "rss_url": "https://www.1mg.com/articles/feed/"
+    },
+    {
+      "name": "Netmeds Health Library",
+      "type": "rss_feed",
+      "category": "e-pharma",
+      "priority": "low",
+      "enabled": true,
+      "rss_url": "https://www.netmeds.com/health-library/feed"
+    }
+    
+    
+  ]
+}
